@@ -1,1 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEW FASHION TAILORING INDUSTRY</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <nav class="navbar">
+
+    <a href="/">Home</a>
+
+    <a href="/customers">Customers</a>
+
+    <a href="/search">Search</a>
+
+    <a href="/measurements">Measurements</a>
+
+    <a href="/orders">Orders</a>
+
+    <a href="/payments">Payments</a>
+
+    <a href="/dashboard">Dashboard</a>
+
+</nav>
+
+    <h1>NEW FASHION TAILORING INDUSTRY</h1>
+
+    <h2>Customer Registration</h2>
+
+    <form>
+
+        <form action="/save_customer" method="POST">
+
+    <label>Customer Name:</label>
+    <input type="text" name="customer_name" id="name" required>
+
+    <br><br>
+
+    <label>Phone Number:</label>
+    <input type="text" name="phone" id="phone" required>
+
+    <br><br>
+
+    <label>Dress Type:</label>
+    <input type="text" name="dress_type" id="dress" required>
+
+    <br><br>
+
+    <label>Amount:</label>
+    <input type="number" name="amount" id="amount" required>
+
+    <br><br>
+
+    <button type="submit">Save Customer</button>
+
+</form>
+
+    </form>
+
+    <p id="message"></p>
+
+        <div class="menu-cards">
+
+    <a href="/customers" class="menu-card">
+        <h3>👥 Customers</h3>
+        <p>View all customers</p>
+    </a>
+
+    <a href="/search" class="menu-card">
+        <h3>🔍 Search</h3>
+        <p>Search customer details</p>
+    </a>
+
+    <a href="/measurements" class="menu-card">
+        <h3>📏 Measurements</h3>
+        <p>Manage measurements</p>
+    </a>
+
+    <a href="/orders" class="menu-card">
+        <h3>🧵 Orders</h3>
+        <p>Manage stitching orders</p>
+    </a>
+
+    <a href="/payments" class="menu-card">
+        <h3>💰 Payments</h3>
+        <p>Manage payments</p>
+    </a>
+
+    <a href="/dashboard" class="menu-card">
+        <h3>📊 Dashboard</h3>
+        <p>View shop summary</p>
+    </a>
+
+</div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</div>
+
+</body>
+
+</html>
